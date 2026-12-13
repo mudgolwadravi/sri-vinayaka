@@ -27,11 +27,11 @@ Official web platform and hourly venue booking engine for **Sri Vinayaka All Cel
    ```
 2. Install dependencies:
    ```bash
-   npm install
+   bun install
    ```
 3. Run the development server:
    ```bash
-   npm run dev
+   bun run dev
    ```
 4. Open [http://localhost:3000](http://localhost:3000).
 

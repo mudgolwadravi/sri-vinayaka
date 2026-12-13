@@ -40,7 +40,7 @@ Follow these steps to deploy **Sri Vinayaka All Celebrations** using 100% free-t
    - `SUPABASE_SERVICE_ROLE_KEY`
    - `NEXT_PUBLIC_SITE_NAME` = `Sri Vinayaka All Celebrations`
    - `NEXT_PUBLIC_APP_URL` = `https://<your-vercel-project>.vercel.app` (update after first deploy if needed)
-4. Click **Deploy**. Vercel runs `npm run build` automatically and assigns a free `.vercel.app` domain.
+4. Click **Deploy**. Vercel detects `bun.lock`, installs with `bun install`, runs `bun run build`, and assigns a free `.vercel.app` domain.
 
 ## Step 4: Configure Supabase Auth Redirect URLs
 
