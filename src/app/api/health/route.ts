@@ -1,13 +1,16 @@
 import { NextResponse } from "next/server";
+import { isSupabaseAdminConfigured, isSupabaseConfigured } from "@/lib/supabase/env";
 
 export async function GET() {
+  const supabaseConfigured = isSupabaseConfigured();
+  const supabaseAdminConfigured = isSupabaseAdminConfigured();
+
   return NextResponse.json({
     ok: true,
     service: "sri-vinayaka-all-celebrations",
-    phase: 1,
-    supabaseConfigured: Boolean(
-      process.env.NEXT_PUBLIC_SUPABASE_URL && process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY
-    ),
+    mode: supabaseAdminConfigured ? "supabase" : "preview_memory",
+    supabaseConfigured,
+    supabaseAdminConfigured,
     timestamp: new Date().toISOString(),
   });
 }
